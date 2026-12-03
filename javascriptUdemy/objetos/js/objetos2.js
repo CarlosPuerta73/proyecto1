@@ -39,3 +39,4 @@ console.log(Object.values(producto3)); //devuelve un array con los valores de la
 
 console.log(Object.entries(producto3)); 
 
+
